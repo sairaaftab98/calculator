@@ -1,2 +1,15 @@
-# calculator
-A simple calculator built using HTML, CSS, and JavaScript.
+# Calculator
+
+A basic calculator built using HTML, CSS, and JavaScript.
+
+## Features
+
+* Basic arithmetic operations (+, −, ×, ÷)
+* Calculator interface with buttons and display screen
+* User input handling
+* Clear screen functionality
+* Real-time result display
+
+
+
+
